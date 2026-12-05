@@ -1,0 +1,41 @@
+# ── 파이썬 ─────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ── 모델·가중치 (GitHub 파일 한도 100MB 초과 또는 재생성 가능) ──
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+qlora_adapter*/
+qwen35-4b-*/
+
+# ── 캐시·외부 도구 ──────────────────────
+.cache/
+hf/
+llama.cpp/
+*.tar.gz
+
+# ── 실행 로그·임시 산출물 ───────────────
+logs/
+*.log
+video/stills/
+*.bak
+
+# ── 실행 중 사람이 고친 분류 (웹 화면 '내보내기'로 쌓이는 파일) ──
+results/train_export.jsonl
+
+# ── 제출용 압축 파일 ────────────────────
+*.zip
+
+# ── 비밀 값·편집기·OS ───────────────────
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

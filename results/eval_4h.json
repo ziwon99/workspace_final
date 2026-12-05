@@ -1,0 +1,14 @@
+{
+  "tag": "4h",
+  "model": "Qwen3.5-4B-Q4_K_M.gguf",
+  "gpu": "NVIDIA A40",
+  "defense": false,
+  "concurrency": 1,
+  "retriever_load_s": 13.2,
+  "time": "2026-12-04 04:43:05",
+  "E1": {
+    "n": 12,
+    "accuracy": 1.0,
+    "wrong": []
+  }
+}
